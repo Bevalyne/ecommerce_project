@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>about</title>
+  <nav>
+            <a href="ecommerce_products.html">Home</a>
+            <a href="customer_reg form.html">About</a>
+           
+        </nav>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f1f1;
+      padding: 40px;
+    }
+
+    .container {
+      width: 500px;
+      margin: auto;
+      background-color: #fff;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"],
+    input[type="date"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .gender-options {
+      margin-top: 6px;
+    }
+
+    .gender-options input {
+      margin-right: 5px;
+    }
+
+    .checkbox-container {
+      margin-top: 15px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .buttons input {
+      padding: 10px 20px;
+      margin: 0 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007bff;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .buttons input[type="reset"] {
+      background-color: #dc3545;
+    }
+
+    .buttons input:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Customer Registration</h2>
+  <form action="#" method="post">
+    <label for="fullname">Full Name</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10-digit number">
+
+    <label for="username">Username</label>
+    <input type="text" id="username" name="username" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="confirmpassword">Confirm Password</label>
+    <input type="password" id="confirmpassword" name="confirmpassword" required>
+
+    <label>Gender</label>
+    <div class="gender-options">
+      <input type="radio" name="gender" value="Male" id="male"> <label for="male">Male</label>
+      <input type="radio" name="gender" value="Female" id="female"> <label for="female">Female</label>
+      <input type="radio" name="gender" value="Other" id="other"> <label for="other">Other</label>
+    </div>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob">
+
+    <label for="address">Shipping Address</label>
+    <textarea id="address" name="address" rows="4" required></textarea>
+
+    <label for="payment">Preferred Payment Method</label>
+    <select id="payment" name="payment">
+      <option value="credit">Credit Card</option>
+      <option value="debit">Debit Card</option>
+      <option value="paypal">PayPal</option>
+      <option value="cod">Cash on Delivery</option>
+    </select>
+
+    <div class="checkbox-container">
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree to the Terms and Conditions</label>
+    </div>
+
+    <div class="buttons">
+      <input type="submit" value="Register">
+      <input type="reset" value="Reset">
+    </div>
+  </form>
+</div>
+
+</body>
+</html>
